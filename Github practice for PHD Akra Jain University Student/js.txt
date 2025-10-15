@@ -1,0 +1,28 @@
+/**
+ * Beginner GitHub Assignment - script.js
+ *
+ * This script adds functionality to the 'Click Me!' button.
+ */
+
+// 1. Get references to the HTML elements
+const button = document.getElementById('actionButton');
+const messageElement = document.getElementById('message');
+
+// 2. Define the action/function to run when the button is clicked
+function handleButtonClick() {
+    // a. Change the text of the message element
+    messageElement.textContent = "🥳 Success! You clicked the button. Now, go make a commit!";
+
+    // b. Change the background color for a visual cue
+    messageElement.style.backgroundColor = '#d4edda'; // Light green
+
+    // c. Disable the button after it's clicked once
+    button.disabled = true;
+    button.textContent = "Done!";
+}
+
+// 3. Attach the function to the button's 'click' event
+button.addEventListener('click', handleButtonClick);
+
+// Optional: Log a message to the console when the script loads
+console.log("Script loaded and event listener attached!");

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner GitHub Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My First GitHub Project! 🚀</h1>
+    </header>
+
+    <main>
+        <p id="message">
+            Hello, World! This is the starting content.
+            Your assignment is to edit these files and push your changes to GitHub.
+        </p>
+        <button id="actionButton">Click Me!</button>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Beginner Dev</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
