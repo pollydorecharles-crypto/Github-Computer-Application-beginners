@@ -14,7 +14,7 @@
 
     <main>
         <p id="message">
-            Hello, World! This is the starting content.
+            Hello, World! This is the starting content. The project has been a practices for my PHD REPOSITORY PUBLISHING. i AM ENJOY IT SO FAR
             Your assignment is to edit these files and push your changes to GitHub.
         </p>
         <button id="actionButton">Click Me!</button>
@@ -26,4 +26,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
